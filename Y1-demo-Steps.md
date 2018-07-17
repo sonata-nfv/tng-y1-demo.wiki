@@ -21,8 +21,12 @@ Policy descriptor for best effort policy can be found here: [[BestEffort policy|
 Average policy is binded with the Silver SLA and contains one rule with tree conditions:
 `if (#haproxy_frontend_sessions > 20 &&  #average_squid_cpu_util > 60% && #squid_vnf_instances < 5) then scale_out per one instance the squid vnf.`
 
+Policy descriptor for average policy can be found here: [[Average policy|https://github.com/sonata-nfv/tng-schema/blob/master/policy-descriptor/examples/NS-squid-haproxy-Elasticity-Policy-Average.yml]]
+
 Premium policy is binded with the Gold SLA and contains one rule with tree conditions:
 `if (#haproxy_frontend_sessions > 10 &&  #average_squid_cpu_util > 50% && #squid_vnf_instances < 10) then scale_out per one instance the squid vnf.`
+
+Policy descriptor for premium policy can be found here: [[Premium policy|https://github.com/sonata-nfv/tng-schema/blob/master/policy-descriptor/examples/NS-squid-haproxy-Elasticity-Policy-Premium.yml]]
 
 
 
