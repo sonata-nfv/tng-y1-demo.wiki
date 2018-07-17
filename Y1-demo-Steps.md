@@ -1,8 +1,16 @@
 # Y1 demo description
+
+
+
 ## Service Level Agreements
-| Metrics/sla | Bronze |Silver |Gold |
-| ------------- | ------------- |------------- |------------- |
-| availability  | > 95%  | > 98%  | > 99.999%  |
+
+|     **SLA**   | **Business Guarantee** | **Metric**   |    
+| ------------- | -------------          |------------- |
+| GOLD          | Availability > 99.999% | Downtime 1 sec/24h (~1 sec)  |
+| SILVER        | Availability > 98 %    | Downtime 1700 sec/24h (~28 mins) | 
+| BRONZE        | Availability > 95%     | Downtime 4320 sec/24h  (~ 1h and 12mins) | 
+
+
 ## Policy enforcement
 | Metrics/policy | Best Effort |average |Premium |
 | ------------- | ------------- |------------- |------------- |
