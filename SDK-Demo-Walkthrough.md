@@ -114,3 +114,7 @@ source venv-tng-sdk/bin/activate
 As a transition to the V&V demo
 
 **TODO**
+
+### IDEA: On-board to SP and OSM as IEEE NFV-SDN
+
+* but don't instantiate yes.
