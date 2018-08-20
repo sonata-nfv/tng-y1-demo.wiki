@@ -117,4 +117,4 @@ As a transition to the V&V demo
 
 ### IDEA: On-board to SP and OSM as IEEE NFV-SDN
 
-* but don't instantiate yes.
+* but don't instantiate on OSM.
