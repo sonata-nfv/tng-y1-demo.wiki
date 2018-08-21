@@ -65,9 +65,16 @@ Show and explain the structure of our descriptors.
 
 ### Step 5: Local project validation
 
-```
+#### CLI
+```bash
 # syntax: yes / integrity: yes / topology: yes
 tng-sdk-validate --project squid-haproxy/ -t
+```
+
+#### GUI
+
+```
+/home/tango/tng-y1-demo/tango/squid-haproxy
 ```
 
 
