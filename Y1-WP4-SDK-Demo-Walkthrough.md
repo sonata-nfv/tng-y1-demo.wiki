@@ -113,18 +113,12 @@ tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 
 ### Step 7: On-board the package to 5GTANGO V&V
 
-- [ ] TODO: on-board to 5GTANGO V&V (http://sta-vnv-ath-v4-0.5gtango.eu)
+Helper scripts for on-boarding can be found in `~/bin`.
 
 ```bash
-./onboard_5gtango.sh http://sta-vnv-ath-v4-0.5gtango.eu tng-y1-demo/tango/eu.5gtango.ns-squid-haproxy.0.1.tgo
+tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
-Collection of tries:
-```
-curl -s -v -i -k -X POST -F "package=@tng-y1-demo/tango/eu.5gtango.ns-squid-haproxy.0.1.tgo" "https://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages" 
-
-curl -s -v -i -k -X GET https://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages
-```
 
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
@@ -151,8 +145,8 @@ The used OSM installation will only show the on-boarding process. We will NOT in
 
 ### 5GTANGO
 
-* SP for demo: http://sta-sp-ath-v4-0.5gtango.eu
-* VnV for demo: http://sta-vnv-ath-v4-0.5gtango.eu
+* SP for demo: https://sta-sp-ath-v4-0.5gtango.eu
+* VnV for demo: https://sta-vnv-ath-v4-0.5gtango.eu
 
 ### OSM
 
