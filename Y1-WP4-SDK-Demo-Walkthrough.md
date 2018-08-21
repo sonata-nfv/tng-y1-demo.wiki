@@ -13,6 +13,15 @@ Activate virtual env:
 source venv-tng-sdk/bin/activate
 ```
 
+Start tng-sdk-validate GUI:
+```bash
+cd ~/tng-sdk-validation/src/tngsdk/validation/gui
+# start (leave terminal open)
+./entrypoint.sh
+# stop (ctrl+c)
+pkill python
+```
+
 ### Step 1: Initialize 5GTANGO SDK workspace
 
 ```bash
@@ -74,6 +83,7 @@ tng-sdk-validate --project squid-haproxy/ -t
 #### GUI
 
 ```
+
 /home/tango/tng-y1-demo/tango/squid-haproxy
 ```
 
