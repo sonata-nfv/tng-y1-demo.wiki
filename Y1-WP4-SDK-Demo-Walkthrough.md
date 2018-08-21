@@ -102,9 +102,9 @@ engrampa eu.5gtango.ns-squid-haproxy.0.1.tgo
 tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 ```
 
-### Step 7: On-board the package to the SP (or V&V)
+### Step 7: On-board the package to 5GTANGO V&V
 
-- [ ] TODO: on-board to 5GTANGO
+- [ ] TODO: on-board to 5GTANGO V&V (http://sta-vnv-ath-v4-0.5gtango.eu)
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
