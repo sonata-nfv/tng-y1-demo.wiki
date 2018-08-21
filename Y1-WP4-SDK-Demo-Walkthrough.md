@@ -65,31 +65,10 @@ Show and explain the structure of our descriptors.
 
 ### Step 5: Local project validation
 
-TODO
+```
+tng-sdk-validate --workspace ~/.tng-workspace --project squid-haproxy/ -s
+```
 
-* Validate project syntax:
-
-  ```bash
-  tng-sdk-validate --project squid-haproxy --workspace ~/.tng-workspace -s
-  ```
-
-  Alternative:
-  * Validate correctness of VNFDs:
-
-    ```bash
-    tng-sdk-validate --function path/to/project/source/vnfd/vnfd1.yml
-    ```
-
-  * Validate correctness of NSD:
-
-    ```bash
-    tng-sdk-validate --service path/to/project/source/nsd/nsd.yml --dpath path/to/project/source/vnfd/ --dext yml -t
-    ```
-
-* This will throw an error because the NSD name isn't in all lowercase letters (violation of schema): `2018-08-13 16:53:31 [ERROR][validator.events] Invalid syntax in service 'eu.5gtango.NS-squid-haproxy.0.1': 'NS-squid-haproxy' does not match '^[a-z0-9\\-_.]+$'`
-
-  * Update the NSD by setting the name to `ns-squid-haproxy` instead
-  * Rerun the validation; now there should be no more errors
 
 ### Packaging
 
