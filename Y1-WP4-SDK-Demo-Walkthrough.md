@@ -57,12 +57,12 @@ As this only has to be done once, it'll show `A workspace already exists in /hom
 ```bash
 cd ~/Downloads
 # show project status
-tng-sdk-project -p squid-haproxy --status
+tng-project -p squid-haproxy --status
 
 # add License file to project:
 cp LICENSE squid-haproxy/LICENSE
-tng-sdk-project -p squid-haproxy --add squid-haproxy/LICENSE
-tng-sdk-project -p squid-haproxy --status
+tng-project -p squid-haproxy --add squid-haproxy/LICENSE
+tng-project -p squid-haproxy --status
 ```
 
 ### Step 4: Switch to prepared `squid-haproxy` project
@@ -70,7 +70,7 @@ tng-sdk-project -p squid-haproxy --status
 ```bash
 cd ~/tng-y1-demo/tango/
 # show project status
-tng-sdk-project -p squid-haproxy --status
+tng-project -p squid-haproxy --status
 # show project structure
 tree squid-haproxy
 # show descriptors
@@ -102,13 +102,13 @@ tng-sdk-validate --project squid-haproxy/ -t
 
 ```bash
 # create the package
-tng-sdk-package -p squid-haproxy/
+tng-package -p squid-haproxy/
 
 # show the package contents
 engrampa eu.5gtango.ns-squid-haproxy.0.1.tgo
 
 # (optionally) unpackage the package
-tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
+tng-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 ```
 
 ### Step 7: On-board the package to 5GTANGO V&V
