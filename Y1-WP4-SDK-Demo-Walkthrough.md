@@ -106,6 +106,12 @@ tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 
 - [ ] TODO: on-board to 5GTANGO
 
+### Step 8 (optional): On-board the package to an OSM v4.0 installation
+
+- [ ] TODO: on-board to OSM
+
+The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM. 
+
 ## Setup
 
 * Clone and install inside virtual environment
