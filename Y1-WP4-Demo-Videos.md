@@ -2,7 +2,7 @@ Collection of WP4 SDK Y1 Demo Videos. These videos are not part of the Y1 live d
 
 ## Project/Packaging:
 
-* [Create and on-board 5GTANGO SDK projects for multiple platforms](https://www.youtube.com/watch?v=sAdZLonRWgc&t=2s)
+* [Create and on-board 5GTANGO SDK projects for multiple platforms and deploy it on the emulator using OSM v4.0](https://www.youtube.com/watch?v=sAdZLonRWgc&t=2s)
 
 ## Image Generation:
 
