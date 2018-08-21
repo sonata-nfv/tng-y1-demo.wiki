@@ -81,10 +81,12 @@ tng-sdk-validate --project squid-haproxy/ -t
 
 #### GUI
 
-```
-
-/home/tango/tng-y1-demo/tango/squid-haproxy
-```
+1. Browse: http://127.0.0.1:8080/
+1. Check: [X] _Syntax_ [X] _Integrity_ [X] _Topology_
+1. Fill _Descriptor Path_: `/home/tango/tng-y1-demo/tango/squid-haproxy`
+1. Hit: _Validate_
+1. Scroll up in _New Validation_ window to see list of validations
+1. Click _View_
 
 
 ### Packaging
@@ -113,6 +115,7 @@ TODO: We need OSM descriptors if we want to onboard to OSM!
   * [`tng-sdk-validation`](https://github.com/sonata-nfv/tng-sdk-validation)
       * GUI installation is documented [here](https://github.com/sonata-nfv/tng-sdk-validation/tree/master/src/tngsdk/validation/gui)
       * `npm webpack` should be done as second command 
+      * Firefox needs addon: https://addons.mozilla.org/en-US/firefox/addon/access-control-allow-origin/
   * [`tng-sdk-package`](https://github.com/sonata-nfv/tng-sdk-package)
 * Clone
   * `tng-sdk-descriptorgen`
