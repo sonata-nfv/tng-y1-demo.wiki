@@ -33,27 +33,29 @@ As this only has to be done once, it'll show `A workspace already exists in /hom
   * haproxy-vnf
   * squid-vnf
 * Generate and show descriptors
-* Download and unzip it
+* Download and unzip it (create new folder `Downloads/squid-haproxy` during unzipping)
 
 ### Step 3: Use tng-project to add files to new project
 
 ```bash
+cd ~/Downloads
 # show project status
-tng-project -p descriptors --status
+tng-project -p squid-haproxy --status
 
 # add License file to project:
-cp LICENSE.txt descriptors/LICENSE.txt
-tng-project -p descriptors --add descriptors/LICENSE.txt
-tng-project -p descriptors --status
+cp LICENSE.txt squid-haproxy/LICENSE.txt
+tng-project -p squid-haproxy --add squid-haproxy/LICENSE.txt
+tng-project -p squid-haproxy --status
 ```
 
 ### Step 4: Switch to prepared `squid-haproxy` project
 
 ```bash
-cd TODO
+cd ~/tng-y1-demo/tango/
 # show project status
 tng-project -p squid-haproxy --status
-
+# show project structure
+tree squid-haproxy
 # show descriptors
 subl TODO
 ```
