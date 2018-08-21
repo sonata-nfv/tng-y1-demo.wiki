@@ -57,8 +57,11 @@ tng-project -p squid-haproxy --status
 # show project structure
 tree squid-haproxy
 # show descriptors
-subl TODO
+subl squid-haproxy
 ```
+
+Show and explain the structure of our descriptors.
+
 
 ### Step 5: Local project validation
 
