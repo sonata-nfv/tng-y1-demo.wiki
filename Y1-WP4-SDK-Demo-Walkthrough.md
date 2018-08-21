@@ -11,7 +11,7 @@ Login: `tango`/`tango`
 Activate VPN tunnel to Athens testbed:
 ```bash
 # in ~/ (keep terminal open)
-sudo ./vpn.sh
+sudo ./vpn_to_athens.sh
 ```
 
 Activate virtual env:
