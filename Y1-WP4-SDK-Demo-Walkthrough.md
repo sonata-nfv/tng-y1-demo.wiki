@@ -132,3 +132,7 @@ The used OSM installation will only show the on-boarding process. We will NOT in
 
 * SP for demo: http://sta-sp-ath-v4-0.5gtango.eu
 * VnV for demo: http://sta-vnv-ath-v4-0.5gtango.eu
+
+### OSM
+
+* Probably: fgcn-osm1.cs.upb.de
