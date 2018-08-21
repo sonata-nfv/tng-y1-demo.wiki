@@ -92,21 +92,19 @@ tng-sdk-validate --project squid-haproxy/ -t
 ### Step 6: Packaging
 
 ```bash
+# create the package
 tng-sdk-package -p squid-haproxy/
-```
 
-Show tha package and its contents.
+# show the package contents
+engrampa eu.5gtango.ns-squid-haproxy.0.1.tgo
+
+# (optionally) unpackage the package
+tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
+```
 
 ### Step 7: On-board the package to the SP (or V&V)
 
-
-
-**TODO**
-
-### IDEA: On-board to SP and OSM as IEEE NFV-SDN
-
-* but don't instantiate on OSM.
-TODO: We need OSM descriptors if we want to onboard to OSM!
+- [ ] TODO: on-board to 5GTANGO
 
 ## Setup
 
