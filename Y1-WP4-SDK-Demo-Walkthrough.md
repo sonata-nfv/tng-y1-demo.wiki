@@ -125,3 +125,10 @@ The used OSM installation will only show the on-boarding process. We will NOT in
   * `tng-sdk-descriptorgen`
   * `tng-y1-demo`
 * Remove any files in the Downloads folder from previous runs except `LICENSE`
+
+## Environment
+
+### 5GTANGO
+
+* SP for demo: http://sta-sp-ath-v4-0.5gtango.eu
+* VnV for demo: http://sta-vnv-ath-v4-0.5gtango.eu
