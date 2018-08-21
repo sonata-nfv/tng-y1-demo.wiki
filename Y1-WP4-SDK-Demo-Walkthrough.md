@@ -1,21 +1,14 @@
 # SDK Demo Walkthrough
 
-## Setup
-
-* Clone and install inside virtual environment
-  * [`tng-sdk-project`](https://github.com/sonata-nfv/tng-sdk-project)
-  * [`tng-sdk-validation`](https://github.com/sonata-nfv/tng-sdk-validation)
-  * [`tng-sdk-package`](https://github.com/sonata-nfv/tng-sdk-package)
-* Clone
-  * `tng-sdk-descriptorgen`
-  * `tng-y1-demo`
-* Remove any files in the Downloads folder from previous runs except `LICENSE.txt`
-* Copy the prepared project from `~/tng-y1-demo/sdk/squid-haproxy` to `~/Downloads/squid-haproxy`. This project should be consistent with the one used in the V&V ([this one?](https://github.com/sonata-nfv/tng-y1-demo/tree/master/tango/squid-haproxy))
-
+We use a pre-installed VirtualBox VM for this demo. You find instructions for the demo setup at the end of this document.
 
 ## Walkthrough
 
-Activate the virtual environment.
+### Step 0.: Preparations
+
+Login: `tango`/`tango`
+
+Activate virtual env:
 ```bash
 source venv-tng-sdk/bin/activate
 ```
@@ -45,7 +38,7 @@ source venv-tng-sdk/bin/activate
   * Set storage to 30 GB
 * Download and unzip it
 
-### Project management
+### Project project
 
 * Show project status: 
 
@@ -118,3 +111,16 @@ As a transition to the V&V demo
 ### IDEA: On-board to SP and OSM as IEEE NFV-SDN
 
 * but don't instantiate on OSM.
+
+
+## Setup
+
+* Clone and install inside virtual environment
+  * [`tng-sdk-project`](https://github.com/sonata-nfv/tng-sdk-project)
+  * [`tng-sdk-validation`](https://github.com/sonata-nfv/tng-sdk-validation)
+  * [`tng-sdk-package`](https://github.com/sonata-nfv/tng-sdk-package)
+* Clone
+  * `tng-sdk-descriptorgen`
+  * `tng-y1-demo`
+* Remove any files in the Downloads folder from previous runs except `LICENSE.txt`
+* Copy the prepared project from `~/tng-y1-demo/sdk/squid-haproxy` to `~/Downloads/squid-haproxy`. This project should be consistent with the one used in the V&V ([this one?](https://github.com/sonata-nfv/tng-y1-demo/tree/master/tango/squid-haproxy))
