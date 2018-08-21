@@ -1,4 +1,4 @@
-Collection of WP4 SDK Y1 Demo Videos:
+Collection of WP4 SDK Y1 Demo Videos. These videos are not part of the Y1 live demo but can be shown on-request.
 
 ## Project/Packaging:
 
