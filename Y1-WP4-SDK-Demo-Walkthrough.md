@@ -89,17 +89,17 @@ tng-sdk-validate --project squid-haproxy/ -t
 1. Click _View_
 
 
-### Packaging
+### Step 6: Packaging
 
-* Package the final project:
+```bash
+tng-sdk-package -p squid-haproxy/
+```
 
-  ```bash
-  tng-package -p squid-haproxy
-  ```
+Show tha package and its contents.
 
-### Upload to V&V
+### Step 7: On-board the package to the SP (or V&V)
 
-As a transition to the V&V demo
+
 
 **TODO**
 
