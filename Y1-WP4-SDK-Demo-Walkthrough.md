@@ -66,7 +66,11 @@ Show and explain the structure of our descriptors.
 ### Step 5: Local project validation
 
 ```
-tng-sdk-validate --workspace ~/.tng-workspace --project squid-haproxy/ -s
+# syntax: yes / integrity: yes / topology: no
+tng-sdk-validate --workspace ~/.tng-workspace --project squid-haproxy/ -i
+
+# syntax: yes / integrity: yes / topology: yes
+tng-sdk-validate --workspace ~/.tng-workspace --project squid-haproxy/ -t
 ```
 
 
