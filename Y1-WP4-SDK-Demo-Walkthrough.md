@@ -48,12 +48,12 @@ As this only has to be done once, it'll show `A workspace already exists in /hom
 ```bash
 cd ~/Downloads
 # show project status
-tng-project -p squid-haproxy --status
+tng-sdk-project -p squid-haproxy --status
 
 # add License file to project:
 cp LICENSE squid-haproxy/LICENSE
-tng-project -p squid-haproxy --add squid-haproxy/LICENSE
-tng-project -p squid-haproxy --status
+tng-sdk-project -p squid-haproxy --add squid-haproxy/LICENSE
+tng-sdk-project -p squid-haproxy --status
 ```
 
 ### Step 4: Switch to prepared `squid-haproxy` project
@@ -61,7 +61,7 @@ tng-project -p squid-haproxy --status
 ```bash
 cd ~/tng-y1-demo/tango/
 # show project status
-tng-project -p squid-haproxy --status
+tng-sdk-project -p squid-haproxy --status
 # show project structure
 tree squid-haproxy
 # show descriptors
