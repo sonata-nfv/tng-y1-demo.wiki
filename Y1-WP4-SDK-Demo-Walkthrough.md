@@ -111,9 +111,10 @@ TODO: We need OSM descriptors if we want to onboard to OSM!
 * Clone and install inside virtual environment
   * [`tng-sdk-project`](https://github.com/sonata-nfv/tng-sdk-project)
   * [`tng-sdk-validation`](https://github.com/sonata-nfv/tng-sdk-validation)
+      * GUI installation is documented [here](https://github.com/sonata-nfv/tng-sdk-validation/tree/master/src/tngsdk/validation/gui)
+      * `npm webpack` should be done as second command 
   * [`tng-sdk-package`](https://github.com/sonata-nfv/tng-sdk-package)
 * Clone
   * `tng-sdk-descriptorgen`
   * `tng-y1-demo`
-* Remove any files in the Downloads folder from previous runs except `LICENSE.txt`
-* Copy the prepared project from `~/tng-y1-demo/sdk/squid-haproxy` to `~/Downloads/squid-haproxy`. This project should be consistent with the one used in the V&V ([this one?](https://github.com/sonata-nfv/tng-y1-demo/tree/master/tango/squid-haproxy))
+* Remove any files in the Downloads folder from previous runs except `LICENSE`
