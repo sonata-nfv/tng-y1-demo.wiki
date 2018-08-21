@@ -19,7 +19,6 @@ cd ~/tng-sdk-validation/src/tngsdk/validation/gui
 # start (leave terminal open)
 ./entrypoint.sh
 # stop (ctrl+c)
-pkill python
 ```
 
 ### Step 1: Initialize 5GTANGO SDK workspace
