@@ -8,6 +8,12 @@ We use a pre-installed VirtualBox VM for this demo. You find instructions for th
 
 Login: `tango`/`tango`
 
+Activate VPN tunnel to Athens testbed:
+```bash
+# in ~/ (keep terminal open)
+sudo ./vpn.sh
+```
+
 Activate virtual env:
 ```bash
 source venv-tng-sdk/bin/activate
