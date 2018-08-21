@@ -119,6 +119,11 @@ tng-sdk-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 ./onboard_5gtango.sh http://sta-vnv-ath-v4-0.5gtango.eu tng-y1-demo/tango/eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
+Collection of tries:
+```
+curl -s -v -i -X POST -F "package=@tng-y1-demo/tango/eu.5gtango.ns-squid-haproxy.0.1.tgo" "http://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages"
+```
+
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
