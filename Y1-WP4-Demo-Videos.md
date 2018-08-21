@@ -8,6 +8,9 @@ Collection of WP4 SDK Y1 Demo Videos. These videos are not part of the Y1 live d
 
 ## Emulator:
 
+* Deploy on the emulator using the 5GTANGO LLCM (TODO)
+* Deploy a service using SONATA SP with emulated VIMs (TODO)
+* [Using the emulator with OSM](https://www.youtube.com/watch?v=d7W5Ixi-dEk)
 * [Containernet 2.0: A Rapid Prototyping Platform for Hybrid Service Function Chains](https://www.youtube.com/watch?v=sJZU7dVAyXE&t=9s)
 
 ## Profiling:
