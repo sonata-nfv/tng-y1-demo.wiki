@@ -4,7 +4,7 @@ We use a pre-installed VirtualBox VM for this demo. You find instructions for th
 
 ## Walkthrough
 
-### Step 0.: Preparations
+### Step 0: Preparations
 
 Login: `tango`/`tango`
 
@@ -13,62 +13,54 @@ Activate virtual env:
 source venv-tng-sdk/bin/activate
 ```
 
-### Tango workspace
+### Step 1: Initialize 5GTANGO SDK workspace
 
-* Start demo by initializing a Tango workspace at `~/.tng-workspace`: 
+```bash
+tng-workspace
+```
 
-  ```bash
-  tng-workspace
-  ```
+This create a new workspace at: `~/.tng-workspace`.
 
-  As this only has to be done once, it'll show `A workspace already exists in /home/tango/.tng-workspace. Please specify a different location.`.
+As this only has to be done once, it'll show `A workspace already exists in /home/tango/.tng-workspace. Please specify a different location.`.
 
-### Descriptor generator GUI
+### Step 2: Initial descriptor/project generation
 
 **TODO:** Replace by local descriptorgen running offline (see [issue](https://github.com/sonata-nfv/tng-sdk-descriptorgen/issues/46)).
 
-* Open https://sonata-nfv.github.io/tng-sdk-descriptorgen/ inside a browser (should be bookmarked)
+* Browser: https://sonata-nfv.github.io/tng-sdk-descriptorgen/
 * Change description: "NS for year 1 demo"
 * Add VNFs:
   * haproxy-vnf
   * squid-vnf
 * Generate and show descriptors
-* As an example, edit the resource requirements of the HA proxy:
-  * Set memory to 4 GB
-  * Set storage to 30 GB
 * Download and unzip it
 
-### Project project
+### Step 3: Use tng-project to add files to new project
 
-* Show project status: 
+```bash
+# show project status
+tng-project -p descriptors --status
 
-  ```bash
-  tng-project -p descriptors --status
-  ```
-* Add License file (or any other file, eg, logo or holiday photo :D):
+# add License file to project:
+cp LICENSE.txt descriptors/LICENSE.txt
+tng-project -p descriptors --add descriptors/LICENSE.txt
+tng-project -p descriptors --status
+```
 
-  ```bash
-  cp LICENSE.txt descriptors/LICENSE.txt
-  tng-project -p descriptors --add descriptors/LICENSE.txt
-  tng-project -p descriptors --status
-  ```
+### Step 4: Switch to prepared `squid-haproxy` project
 
-* Now change to using `squid-haproxy` instead of the downloaded `descriptors` folder:
+```bash
+cd TODO
+# show project status
+tng-project -p squid-haproxy --status
 
-  * Explain that the generated descriptors were manually extended to define the service specifics (manual modification skipped in the demo); organized into folders; logo etc was added
+# show descriptors
+subl TODO
+```
 
-* Show project status: 
+### Step 5: Local project validation
 
-  ```bash
-  tng-project -p squid-haproxy --status
-  ```
-  Now shows some more files. **TODO:** What to do with the generated OSM descriptors? Simply add to the `squid-haproxy` project?
-
-### Project validation
-
-**TODO:** Use validation GUI once available. Until then prepare with validation CLI.
-
-**TODO:** Does the validation tool expect the VNFDs to be in a separate directory specified by `dpath` below?
+TODO
 
 * Validate project syntax:
 
@@ -111,7 +103,7 @@ As a transition to the V&V demo
 ### IDEA: On-board to SP and OSM as IEEE NFV-SDN
 
 * but don't instantiate on OSM.
-
+TODO: We need OSM descriptors if we want to onboard to OSM!
 
 ## Setup
 
