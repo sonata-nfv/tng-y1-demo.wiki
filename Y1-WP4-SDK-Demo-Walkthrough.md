@@ -129,13 +129,15 @@ Helper scripts for on-boarding can be found in `~/bin`.
 tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
-
+- [ ] TODO: show package in BSS (put link here and as favorite to VM)
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
 - [ ] TODO: on-board to OSM
 
-The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM. 
+The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM.
+
+
 
 
 ### Step X: THE END
@@ -214,4 +216,16 @@ Description of the target environments, e.g., the 5GTANGO SP to on-board the fin
 
 ### OSM
 
-* Probably: fgcn-osm1.cs.upb.de
+* Target: fgcn-osm1.cs.upb.de
+* GUI: http://fgcn-osm1.cs.upb.de/
+
+#### Prepare the OSM machine
+
+Configurations are done in `.profile`
+
+1. `screen`
+1. `cd tng-sdk-package`
+1. `source venv/bin/activate`
+1. `tng-pkg -s -v`
+
+
