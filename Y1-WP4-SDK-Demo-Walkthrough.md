@@ -143,23 +143,21 @@ The following bugs can be introduced into the prepared demo project prior a demo
 
 NSD: `squid-haproxy/Definitions/ns-squid-haproxy.yaml`
 ```yaml
-### BUG 1
+### BUG 1 (syntax)
 vendorr: "eu.5gtango"  # BUG: 'vendorr' should be 'vendor'
 name: "ns-squid-haproxy"
 version: "0.1"
 author: "Luis Hens"
 description: "Ns for year 1 demo"
 
-
-### BUG 2
+### BUG 2 (integrity)
 network_functions:
   - vnf_id: "vnf_squid"
     vnf_vendor: "de.5gtango"  # BUG: 'de' should be 'eu'
     vnf_name: "squid-vnf"
     vnf_version: "0.2"
 
-
-### BUG 3
+### BUG 3 (topology)
 virtual_links:
   - id: "mgmt"
     connectivity_type: "E-LAN"
