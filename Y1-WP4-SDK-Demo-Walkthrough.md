@@ -128,8 +128,11 @@ tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.
 The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM. 
 
 ---
-                            ~~ THE END ~~
+~~ THE END ~~
 ---
+
+
+# Additional Information
 
 ## Bugs to be introduced before demo
 
