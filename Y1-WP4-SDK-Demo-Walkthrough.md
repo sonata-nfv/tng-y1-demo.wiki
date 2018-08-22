@@ -131,7 +131,7 @@ tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.
 
 Show on-boarded packages:
 
-* 5GTANGO BSS: https://sta-vnv-ath-v4-0.5gtango.eu
+* 5GTANGO Portal: https://sta-vnv-ath-v4-0.5gtango.eu
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
