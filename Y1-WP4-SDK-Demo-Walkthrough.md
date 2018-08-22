@@ -133,11 +133,20 @@ tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
-- [ ] TODO: on-board to OSM
-
 The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM.
 
+Prepare OSM platform: [see here]()
 
+```bash
+tng-onboard-osm http://fgcn-osm1.cs.upb.de eu.5gtango.osm-service-example.0.1.tgo
+```
+
+Show on-boaded packages:
+
+* OSM GUI: http://fgcn-osm1.cs.upb.de/
+
+- **TODO**: Have a single service project/package for both platforms
+- **TODO**: Check possible issues with UPB firewall to access OSM machine remotely
 
 
 ### Step X: THE END
@@ -227,5 +236,3 @@ Configurations are done in `.profile`
 1. `cd tng-sdk-package`
 1. `source venv/bin/activate`
 1. `tng-pkg -s -v`
-
-
