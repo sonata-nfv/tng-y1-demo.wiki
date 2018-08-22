@@ -131,6 +131,25 @@ The used OSM installation will only show the on-boarding process. We will NOT in
                             ~~ THE END ~~
 ---
 
+## Bugs to be introduced before demo
+
+The following bugs can be introduced into the prepared demo project prior a demo run. They are then detected in the validation step and can be fixed live!
+
+fileA
+```yaml
+TODO
+```
+
+fileA
+```yaml
+TODO
+```
+
+fileA
+```yaml
+TODO
+```
+
 ## Setup
 
 * Clone and install inside virtual environment
