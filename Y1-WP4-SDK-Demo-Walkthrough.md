@@ -92,6 +92,12 @@ Show and explain the structure of our descriptors.
 tng-sdk-validate --project squid-haproxy/ -t
 ```
 
+##### Using custom rules (work in progress/TODO)
+
+```bash
+tng-sdk-validate --project squid-haproxy/ -c --cfile ../sdk/validation/rule1.yml 
+```
+
 #### GUI
 
 1. Browse: http://127.0.0.1:8080/
