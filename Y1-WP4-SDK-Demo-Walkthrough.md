@@ -147,7 +147,7 @@ Show on-boarded packages:
 
 * OSM GUI: http://fgcn-osm1.cs.upb.de/
 
-- **TODO**: Have a single service project/package for both platforms
+- **TODO**: Have a single service project/package for both platforms (currently the command points to an specialized package)
 - **TODO**: Check possible issues with UPB firewall to access OSM machine remotely
 
 
