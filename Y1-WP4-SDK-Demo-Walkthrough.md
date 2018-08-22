@@ -1,6 +1,8 @@
 # SDK Demo Walkthrough
 
-We use a pre-installed VirtualBox VM for this demo. You find instructions for the demo setup at the end of this document.
+This page documents the 5GTANGO Y1 Review Demo of WP4 (SDK) step by step.
+
+We use a pre-installed VirtualBox VM for this demo. You find instructions for the demo setup at the end of this document. We cannot make the VM public due to login credentials stored in it. Ask Manuel (UPB) if you need details.
 
 ## Walkthrough
 
