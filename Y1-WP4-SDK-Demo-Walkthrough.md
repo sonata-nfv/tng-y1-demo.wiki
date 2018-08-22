@@ -127,6 +127,10 @@ tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.
 
 The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM. 
 
+---
+END END END END END END END END END END END END END END 
+---
+
 ## Setup
 
 * Clone and install inside virtual environment
@@ -141,7 +145,9 @@ The used OSM installation will only show the on-boarding process. We will NOT in
   * `tng-y1-demo`
 * Remove any files in the Downloads folder from previous runs except `LICENSE`
 
-## Environment
+## Target Environment
+
+Description of the target environments, e.g., the 5GTANGO SP to on-board the final service at the end of this demo.
 
 ### 5GTANGO
 
