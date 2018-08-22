@@ -129,19 +129,21 @@ Helper scripts for on-boarding can be found in `~/bin`.
 tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
-- [ ] TODO: show package in BSS (put link here and as favorite to VM)
+Show on-boarded packages:
+
+* 5GTANGO BSS: https://sta-vnv-ath-v4-0.5gtango.eu
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
 The used OSM installation will only show the on-boarding process. We will NOT instantiate on OSM.
 
-Prepare OSM platform: [see here]()
+Prepare OSM platform: [see here](https://github.com/sonata-nfv/tng-y1-demo/wiki/Y1-WP4-SDK-Demo-Walkthrough#prepare-the-osm-machine)
 
 ```bash
 tng-onboard-osm http://fgcn-osm1.cs.upb.de eu.5gtango.osm-service-example.0.1.tgo
 ```
 
-Show on-boaded packages:
+Show on-boarded packages:
 
 * OSM GUI: http://fgcn-osm1.cs.upb.de/
 
