@@ -87,14 +87,16 @@ Show and explain the structure of our descriptors.
 ### Step 5: Local project validation
 
 #### CLI
+
+Default:
 ```bash
-# syntax: yes / integrity: yes / topology: yes
+# syntax: yes / integrity: yes / topology: yes / custom: no
 tng-sdk-validate --project squid-haproxy/ -t
 ```
 
-##### Using custom rules (work in progress/TODO)
-
+Custom rules:
 ```bash
+# syntax: yes / integrity: yes / topology: yes / custom: yes
 tng-sdk-validate --project squid-haproxy/ -c --cfile ../sdk/validation/rule1.yml 
 ```
 
@@ -192,15 +194,17 @@ virtual_links:
       - "mgmt"
 ```
 
-fileA
+VNFD: `squid-haproxy/Definitions/haproxy_vnf.yaml`
 ```yaml
-TODO
+### BUG 4 (custom rule)
+resource_requirements:
+      cpu:
+        vcpus: 1
+      memory:
+        size: 4   # BUG: use 3 instead of 4
+        size_unit: "GB"
 ```
 
-fileA
-```yaml
-TODO
-```
 
 ## Setup
 
