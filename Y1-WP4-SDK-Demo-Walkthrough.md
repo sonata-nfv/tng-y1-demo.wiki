@@ -229,6 +229,20 @@ Description of the target environments, e.g., the 5GTANGO SP to on-board the fin
 * SP for demo: https://sta-sp-ath-v4-0.5gtango.eu
 * VnV for demo: https://sta-vnv-ath-v4-0.5gtango.eu
 
+
+#### List Packages
+
+```
+curl -k https://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages/
+```
+
+#### Delete Packages
+
+```
+curl -k -X DELETE https://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages/ {UUDI}
+```
+
+
 ### OSM
 
 * Target: fgcn-osm1.cs.upb.de
