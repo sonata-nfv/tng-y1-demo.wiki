@@ -142,7 +142,7 @@ The used OSM installation will only show the on-boarding process. We will NOT in
 Prepare OSM platform: [see here](https://github.com/sonata-nfv/tng-y1-demo/wiki/Y1-WP4-SDK-Demo-Walkthrough#prepare-the-osm-machine)
 
 ```bash
-tng-onboard-osm http://fgcn-osm1.cs.upb.de eu.5gtango.osm-service-example.0.1.tgo
+tng-onboard-osm http://fgcn-osm1.cs.upb.de eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
 Show on-boarded packages:
