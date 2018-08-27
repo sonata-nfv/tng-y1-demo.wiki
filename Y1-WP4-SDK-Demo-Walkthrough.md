@@ -46,8 +46,6 @@ As this only has to be done once, it'll show `A workspace already exists in /hom
 
 ### Step 2: Initial descriptor/project generation
 
-**TODO:** Replace by local descriptorgen running offline (see [issue](https://github.com/sonata-nfv/tng-sdk-descriptorgen/issues/46)).
-
 * Browser: https://sonata-nfv.github.io/tng-sdk-descriptorgen/
 * Change description: "NS for year 1 demo"
 * Add VNFs:
