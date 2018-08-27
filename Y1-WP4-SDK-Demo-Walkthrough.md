@@ -186,7 +186,7 @@ virtual_links:
   - id: "mgmt"
     connectivity_type: "E-LAN"
     connection_points_reference:
-      - "vnf_squid:cpmgmtt"  # BUG 'cpmgmtt' should be 'cpmgmtt'
+      - "vnf_squid:cpmgmtt"  # BUG 'cpmgmtt' should be 'cpmgmt'
       - "vnf_haproxy:cpmgmt"      
       - "mgmt"
 ```
