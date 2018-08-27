@@ -62,8 +62,8 @@ cd ~/Downloads
 tng-project -p squid-haproxy --status
 
 # add License file to project:
-cp LICENSE squid-haproxy/LICENSE
-tng-project -p squid-haproxy --add squid-haproxy/LICENSE
+cp ~/LICENSE.txt squid-haproxy/LICENSE.txt
+tng-project -p squid-haproxy --add squid-haproxy/LICENSE.txt
 tng-project -p squid-haproxy --status
 ```
 
