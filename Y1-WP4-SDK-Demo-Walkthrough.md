@@ -18,7 +18,7 @@ Activate VPN tunnel to Athens testbed:
 sudo ./vpn_to_athens.sh
 
 # check connectivity
-curl http://sta-vnv-ath-v4-0.5gtango.eu
+curl -k https://sta-vnv-ath-v4-0.5gtango.eu
 ```
 
 Activate virtual env:
