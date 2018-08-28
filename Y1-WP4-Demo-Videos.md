@@ -2,7 +2,7 @@
 
 * [5GTANGO WP4 Y1 demo](https://youtu.be/Hgszt81cIfw)
 
-# WP4 Video Collection
+## WP4 Video Collection
 
 Collection of WP4 SDK Y1 Demo Videos. These videos are not part of the Y1 live demo but can be shown on-request.
 
