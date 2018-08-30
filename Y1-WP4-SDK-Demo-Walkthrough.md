@@ -145,7 +145,7 @@ tng-onboard-osm http://fgcn-osm1.cs.upb.de eu.5gtango.ns-squid-haproxy.0.1.tgo
 
 Show on-boarded packages:
 
-* OSM GUI: http://fgcn-osm1.cs.upb.de/
+* OSM GUI: http://fgcn-tango-1.cs.upb.de/
 
 - **TODO**: Check possible issues with UPB firewall to access OSM machine remotely
 
@@ -246,8 +246,8 @@ curl -k -X DELETE https://sta-vnv-ath-v4-0.5gtango.eu/api/v3/packages/ {UUDI}
 
 ### OSM
 
-* Target: fgcn-osm1.cs.upb.de
-* GUI: http://fgcn-osm1.cs.upb.de/
+* Target: fgcn-tango-1.cs.upb.de
+* GUI: http://fgcn-tango-1.cs.upb.de/
 
 #### Prepare the OSM machine
 
