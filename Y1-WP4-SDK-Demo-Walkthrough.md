@@ -147,8 +147,6 @@ Show on-boarded packages:
 
 * OSM GUI: http://fgcn-tango-1.cs.upb.de/
 
-- **TODO**: Check possible issues with UPB firewall to access OSM machine remotely
-
 
 ### Step X: THE END
 
