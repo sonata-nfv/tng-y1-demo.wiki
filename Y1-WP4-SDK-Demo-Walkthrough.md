@@ -126,12 +126,12 @@ tng-package -u eu.5gtango.ns-squid-haproxy.0.1.tgo -o example
 Helper scripts for on-boarding can be found in `~/bin`.
 
 ```bash
-tng-onboard https://sta-vnv-ath-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.tgo
+tng-onboard https://sta-vnv-ava-v4-0.5gtango.eu eu.5gtango.ns-squid-haproxy.0.1.tgo
 ```
 
 Show on-boarded packages:
 
-* 5GTANGO Portal: https://sta-vnv-ath-v4-0.5gtango.eu
+* 5GTANGO Portal: https://sta-vnv-ava-v4-0.5gtango.eu
 
 ### Step 8 (optional): On-board the package to an OSM v4.0 installation
 
